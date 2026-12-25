@@ -3,7 +3,7 @@
 ## Try the GUI
 
 On Windows, download
-**[Optimizer-Playground.exe](https://github.com/3bdelhadYy/math404-optimizers-from-scratch/raw/main/Optimizer-Playground.exe)**
+**[Optimizer-Playground.exe]([https://github.com/3bdelhadYy/math404-optimizers-from-scratch/raw/main/Optimizer-Playground.exe](https://github.com/3bdelhadYy/Deep-learning-optimizers-from-scratch-with-PyTorch-checks-and-GUI/releases/latest/download/Optimizer-Playground.exe))**
 and double-click it. Nothing needs to be installed, and the file works on its own. It unpacks
 itself first, so it takes 10 to 25 seconds to open. The program is not signed, so Windows may
 show a warning: click **More info**, then **Run anyway**.
