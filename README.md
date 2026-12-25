@@ -45,7 +45,6 @@ Things to try:
 | `test_optimizers.py` | Comparison with PyTorch |
 | `test_gui.py` | Checks that the GUI matches `optimizers.py` |
 | `make_figures.py` | Reproduces the report's figures and tables |
-| `build_exe/` | What was used to build the .exe |
-| `report/` | LaTeX source of the report |
+
 
 The tests also need `pip install torch pytest`. Run them with `python -m pytest`.
